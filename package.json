@@ -1,0 +1,14 @@
+{
+  "name": "window-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node prepare-source.js && vite",
+    "build": "node prepare-source.js && vite build --base=./"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vite": "6.4.6"
+  }
+}
